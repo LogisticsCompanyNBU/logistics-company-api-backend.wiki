@@ -1,0 +1,3 @@
+![authenteication-and-authorization-logistics-company](https://user-images.githubusercontent.com/9638278/217300119-62c9b232-7157-410f-8b6e-afbbd2b28d6a.jpg)
+
+Diagram above explains the steps which the user should follow when requesting a resource from the API Backend application. This is a standard "password" grant flow. This means that the user exchanges the credentials for an access_token and refresh_token
