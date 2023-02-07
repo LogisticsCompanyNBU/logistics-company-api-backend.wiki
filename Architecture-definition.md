@@ -11,5 +11,4 @@ _Components definition:_
 * Keycloak DB - PostgreSQL database for management of Keycloak users
 * Logistics Company API DB - PostgreSQL database for storage of Companies, Clients, Employees, Packages and Deliveries
 
-_User creation concept_: when a user is being created, it is first created into the Keycloak application and upon successful creation, it is stored as a metadata in the database of the API server. 
-TODO: more
+_User creation concept_: when a user is being created, it is first created into the Keycloak application and upon successful creation, it is stored as a metadata in the database of the API server. If there is an error during Keycloak user creation, the user is not created at all. If, on the hand, the user is created successfully in the Keycloak and the creation of the user fails in the database, then the user is rollbacked. This makes the user creation idempotent.
