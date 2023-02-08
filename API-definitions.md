@@ -1,0 +1,1 @@
+Logistics Company API definitions are located at this URL: https://app.swaggerhub.com/apis/enchobelezirev/LogisticsCompany/1.0.0#/package%20deliveries%20operations
